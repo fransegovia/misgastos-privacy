@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Política de privacidad de MisGastos+ / Privacy Policy for MyExpenses+.">
+  <meta name="theme-color" content="#172554">
+  <title>Privacidad · MisGastos+</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172033;
+      --muted: #647084;
+      --line: #e4e8ef;
+      --surface: #ffffff;
+      --page: #f4f6fa;
+      --accent: #244b87;
+      --accent-soft: #eaf0fa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    header {
+      background: linear-gradient(135deg, #172554, #28518b);
+      color: #fff;
+      padding: 48px 20px 38px;
+      text-align: center;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.15rem;
+      font-weight: 750;
+      letter-spacing: -.02em;
+    }
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: #fff;
+      color: #244b87;
+      font-weight: 800;
+    }
+    h1 { margin: 18px 0 6px; font-size: clamp(1.8rem, 5vw, 2.5rem); line-height: 1.15; }
+    header p { margin: 0; color: #dbe6f7; }
+    main {
+      width: min(860px, calc(100% - 32px));
+      margin: 28px auto 56px;
+    }
+    .toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .updated { color: var(--muted); font-size: .9rem; }
+    .language {
+      display: inline-flex;
+      padding: 4px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--surface);
+      gap: 3px;
+    }
+    .language button {
+      border: 0;
+      border-radius: 999px;
+      background: transparent;
+      color: var(--muted);
+      padding: 8px 15px;
+      font: inherit;
+      font-size: .9rem;
+      font-weight: 650;
+      cursor: pointer;
+    }
+    .language button[aria-pressed="true"] {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    article {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: clamp(22px, 5vw, 44px);
+      box-shadow: 0 8px 28px rgba(24, 39, 75, .05);
+    }
+    article h2 {
+      margin: 30px 0 8px;
+      font-size: 1.2rem;
+      line-height: 1.35;
+    }
+    article h2:first-child { margin-top: 0; }
+    article p { margin: 8px 0 14px; }
+    article ul { padding-left: 1.35rem; margin: 8px 0 16px; }
+    article li { padding-left: 3px; margin: 4px 0; }
+    .placeholder { color: #8a4b16; font-style: italic; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: .88rem;
+      padding: 22px 10px 0;
+    }
+    [hidden] { display: none !important; }
+    @media (max-width: 520px) {
+      header { padding-top: 36px; }
+      .toolbar { align-items: flex-start; }
+      article { border-radius: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="brand-mark">M+</span><span>MisGastos+ <span style="font-weight:500;opacity:.85">/ MyExpenses+</span></span></div>
+    <h1>Política de privacidad</h1>
+    <p>Privacy Policy</p>
+  </header>
+
+  <main>
+    <div class="toolbar">
+      <span class="updated" id="updated-es">Última actualización: 6 de diciembre de 2026</span>
+      <span class="updated" id="updated-en" hidden>Last updated: December 6, 2026</span>
+      <div class="language" role="group" aria-label="Language">
+        <button type="button" id="es-button" aria-pressed="true">Español</button>
+        <button type="button" id="en-button" aria-pressed="false">English</button>
+      </div>
+    </div>
+
+    <article id="spanish" lang="es">
+      <h2>1. Responsable de la aplicación</h2>
+      <p>MisGastos+ es una aplicación para gestionar gastos recurrentes, suscripciones, pagos y gastos compartidos.</p>
+      <p><strong>Responsable:</strong> <span class="placeholder">[Nombre y apellidos del desarrollador]</span><br>
+      <strong>Correo electrónico de contacto:</strong> <span class="placeholder">[Correo electrónico de soporte]</span></p>
+      <p>La aplicación está desarrollada y distribuida por un desarrollador independiente.</p>
+
+      <h2>2. Información gestionada por la aplicación</h2>
+      <p>MisGastos+ permite al usuario introducir y almacenar información relacionada con su economía personal, como:</p>
+      <ul>
+        <li>Gastos recurrentes y suscripciones.</li>
+        <li>Nombres de proveedores y categorías.</li>
+        <li>Importes, monedas, precios y periodicidades de pago.</li>
+        <li>Métodos de pago.</li>
+        <li>Fechas previstas y reales de los pagos.</li>
+        <li>Nombres de participantes y datos relativos al reparto de gastos compartidos.</li>
+        <li>Notas y otra información que el usuario decida introducir.</li>
+      </ul>
+      <p>Esta información se utiliza exclusivamente para proporcionar las funcionalidades de gestión, consulta, organización y seguimiento de gastos de la aplicación.</p>
+
+      <h2>3. Almacenamiento y sincronización mediante iCloud</h2>
+      <p>Los datos se almacenan localmente en el dispositivo y se sincronizan entre los dispositivos del usuario mediante la base de datos privada de iCloud (CloudKit), asociada a su cuenta de Apple.</p>
+      <p>El desarrollador no mantiene servidores propios para almacenar los datos financieros de los usuarios ni dispone de acceso directo a los datos almacenados en las bases privadas de iCloud de los usuarios.</p>
+      <p>La sincronización depende de que el usuario tenga habilitado iCloud y de los servicios proporcionados por Apple.</p>
+      <p>El tratamiento de los datos por parte de Apple está sujeto a su propia política de privacidad y a las condiciones de sus servicios.</p>
+
+      <h2>4. Suscripciones y compras</h2>
+      <p>MisGastos+ ofrece suscripciones Premium mensual y anual mediante el sistema de compras integradas de Apple (StoreKit).</p>
+      <p>Los pagos y la gestión de las suscripciones son procesados por Apple. El desarrollador no recibe los datos bancarios ni los números de las tarjetas de pago utilizados por el usuario.</p>
+      <p>La aplicación recibe la información necesaria para comprobar el estado de la suscripción y habilitar las funcionalidades Premium.</p>
+
+      <h2>5. Cotizaciones de divisas</h2>
+      <p>La aplicación puede consultar los tipos de cambio publicados por el Banco Central Europeo para realizar conversiones de divisas y conservar su histórico.</p>
+      <p>Estas consultas se realizan directamente al servicio de datos del Banco Central Europeo.</p>
+      <p>No se envían los gastos, importes personales ni otros datos financieros del usuario para obtener las cotizaciones. Como ocurre con cualquier conexión a un servicio externo, el proveedor puede recibir información técnica de la conexión, como la dirección IP del dispositivo.</p>
+
+      <h2>6. Avisos de pagos pendientes</h2>
+      <p>La aplicación puede mostrar un indicador en el icono de la aplicación para informar al usuario de que tiene pagos pendientes de confirmar.</p>
+      <p>Este indicador se calcula y gestiona en el propio dispositivo. MisGastos+ no utiliza un servicio propio de notificaciones push para esta funcionalidad.</p>
+
+      <h2>7. Publicidad, analítica y seguimiento</h2>
+      <p>MisGastos+ no incorpora publicidad de terceros, herramientas de analítica, sistemas de seguimiento publicitario ni servicios externos de elaboración de perfiles de usuario.</p>
+      <p>El desarrollador no vende ni cede los datos financieros introducidos en la aplicación a terceros.</p>
+
+      <h2>8. Conservación y eliminación de los datos</h2>
+      <p>Los datos se conservan mientras el usuario mantenga la información almacenada en la aplicación y en su cuenta privada de iCloud.</p>
+      <p>Los registros que la aplicación permite eliminar pueden borrarse desde sus propias funcionalidades. Las modificaciones y eliminaciones se sincronizan mediante iCloud entre los dispositivos correspondientes.</p>
+      <p>La eliminación de la aplicación del dispositivo no implica necesariamente la eliminación de los datos que puedan permanecer almacenados en iCloud. El usuario puede gestionar el almacenamiento de iCloud desde los ajustes de su cuenta de Apple.</p>
+
+      <h2>9. Seguridad</h2>
+      <p>MisGastos+ utiliza los mecanismos de almacenamiento y protección proporcionados por Apple, incluidos SwiftData y CloudKit.</p>
+      <p>La sincronización se realiza mediante la base de datos privada de CloudKit, que utiliza los mecanismos de seguridad y cifrado proporcionados por Apple.</p>
+
+      <h2>10. Derechos y consultas</h2>
+      <p>Para cualquier consulta relacionada con esta política de privacidad o con el funcionamiento de la aplicación, el usuario puede contactar con el responsable mediante el correo electrónico indicado en el apartado 1.</p>
+      <p>El usuario también puede gestionar la información almacenada en su dispositivo y en su cuenta de iCloud mediante las opciones que proporcionan la aplicación y los servicios de Apple.</p>
+
+      <h2>11. Cambios en esta política</h2>
+      <p>Esta política de privacidad podrá actualizarse cuando se incorporen nuevas funcionalidades o cambien las prácticas de tratamiento de datos de la aplicación.</p>
+      <p>La versión vigente estará disponible mediante el enlace público de la política de privacidad de MisGastos+.</p>
+    </article>
+
+    <article id="english" lang="en" hidden>
+      <h2>1. App developer</h2>
+      <p>MisGastos+ (MyExpenses+) is an application for managing recurring expenses, subscriptions, payments and shared expenses.</p>
+      <p><strong>Developer:</strong> <span class="placeholder">[Developer's full name]</span><br>
+      <strong>Contact email:</strong> <span class="placeholder">[Support email address]</span></p>
+      <p>The application is developed and distributed by an independent developer.</p>
+
+      <h2>2. Information handled by the app</h2>
+      <p>MisGastos+ allows users to enter and store information related to their personal finances, including:</p>
+      <ul>
+        <li>Recurring expenses and subscriptions.</li>
+        <li>Merchant and category names.</li>
+        <li>Amounts, currencies, prices and payment frequencies.</li>
+        <li>Payment methods.</li>
+        <li>Expected and actual payment dates.</li>
+        <li>Participant names and information related to shared expense allocation.</li>
+        <li>Notes and other information that users choose to enter.</li>
+      </ul>
+      <p>This information is used exclusively to provide the app's expense management, consultation, organization and tracking features.</p>
+
+      <h2>3. Data storage and synchronization through iCloud</h2>
+      <p>Data is stored locally on the device and synchronized across the user's devices through their private iCloud database (CloudKit), associated with their Apple Account.</p>
+      <p>The developer does not operate its own servers to store users' financial data and does not have direct access to data stored in users' private iCloud databases.</p>
+      <p>Synchronization depends on the user having iCloud enabled and on the services provided by Apple.</p>
+      <p>Apple's handling of data is also subject to its own privacy policy and service terms.</p>
+
+      <h2>4. Subscriptions and purchases</h2>
+      <p>MisGastos+ offers monthly and yearly Premium subscriptions through Apple's in-app purchase system (StoreKit).</p>
+      <p>Payments and subscription management are processed by Apple. The developer does not receive users' bank details or payment card numbers.</p>
+      <p>The app receives the information necessary to verify subscription status and enable Premium features.</p>
+
+      <h2>5. Currency exchange rates</h2>
+      <p>The app may retrieve exchange rates published by the European Central Bank to convert currencies and maintain historical exchange rate information.</p>
+      <p>These requests are made directly to the European Central Bank's data service.</p>
+      <p>Users' expenses, personal amounts and other financial information are not sent when retrieving exchange rates. As with any connection to an external service, the provider may receive technical connection information, such as the device's IP address.</p>
+
+      <h2>6. Pending payment reminders</h2>
+      <p>The app can display a badge on its application icon to inform users that they have payments awaiting confirmation.</p>
+      <p>This badge is calculated and managed directly on the device. MisGastos+ does not use its own push notification service for this feature.</p>
+
+      <h2>7. Advertising, analytics and tracking</h2>
+      <p>MisGastos+ does not include third-party advertising, analytics tools, advertising tracking systems or external user profiling services.</p>
+      <p>The developer does not sell or disclose financial data entered into the app to third parties.</p>
+
+      <h2>8. Data retention and deletion</h2>
+      <p>Data is retained as long as users keep the information stored in the app and in their private iCloud account.</p>
+      <p>Records that the app allows users to delete can be removed through the app's own features. Changes and deletions are synchronized through iCloud across the relevant devices.</p>
+      <p>Deleting the app from a device does not necessarily delete data that may remain stored in iCloud. Users can manage their iCloud storage through their Apple Account settings.</p>
+
+      <h2>9. Security</h2>
+      <p>MisGastos+ uses the storage and protection mechanisms provided by Apple, including SwiftData and CloudKit.</p>
+      <p>Synchronization takes place through CloudKit's private database, which uses the security and encryption mechanisms provided by Apple.</p>
+
+      <h2>10. User rights and enquiries</h2>
+      <p>For any questions regarding this privacy policy or the operation of the app, users may contact the developer using the email address provided in section 1.</p>
+      <p>Users can also manage information stored on their device and in their iCloud account through the options provided by the app and Apple's services.</p>
+
+      <h2>11. Changes to this policy</h2>
+      <p>This privacy policy may be updated when new features are introduced or when the app's data handling practices change.</p>
+      <p>The current version will be available through the public privacy policy link for MisGastos+.</p>
+    </article>
+
+    <footer>MisGastos+ / MyExpenses+</footer>
+  </main>
+
+  <script>
+    const esButton = document.getElementById('es-button');
+    const enButton = document.getElementById('en-button');
+    const spanish = document.getElementById('spanish');
+    const english = document.getElementById('english');
+    const updatedEs = document.getElementById('updated-es');
+    const updatedEn = document.getElementById('updated-en');
+
+    function setLanguage(language) {
+      const isSpanish = language === 'es';
+      spanish.hidden = !isSpanish;
+      english.hidden = isSpanish;
+      updatedEs.hidden = !isSpanish;
+      updatedEn.hidden = isSpanish;
+      esButton.setAttribute('aria-pressed', String(isSpanish));
+      enButton.setAttribute('aria-pressed', String(!isSpanish));
+      document.documentElement.lang = language;
+      document.title = isSpanish ? 'Privacidad · MisGastos+' : 'Privacy · MyExpenses+';
+    }
+
+    esButton.addEventListener('click', () => setLanguage('es'));
+    enButton.addEventListener('click', () => setLanguage('en'));
+    setLanguage('es');
+  </script>
+</body>
+</html>
