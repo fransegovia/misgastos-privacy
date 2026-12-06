@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ayuda y soporte de MisGastos+ / Help and support for MyExpenses+.">
+  <meta name="theme-color" content="#172554">
+  <title>Soporte · MisGastos+</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172033;
+      --muted: #647084;
+      --line: #e4e8ef;
+      --surface: #ffffff;
+      --page: #f4f6fa;
+      --accent: #244b87;
+      --accent-soft: #eaf0fa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    header {
+      background: linear-gradient(135deg, #172554, #28518b);
+      color: #fff;
+      padding: 48px 20px 38px;
+      text-align: center;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.15rem;
+      font-weight: 750;
+      letter-spacing: -.02em;
+    }
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: #fff;
+      color: #244b87;
+      font-weight: 800;
+    }
+    h1 { margin: 18px 0 6px; font-size: clamp(1.8rem, 5vw, 2.5rem); line-height: 1.15; }
+    header p { margin: 0; color: #dbe6f7; }
+    main {
+      width: min(860px, calc(100% - 32px));
+      margin: 28px auto 56px;
+    }
+    .toolbar {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .language {
+      display: inline-flex;
+      padding: 4px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--surface);
+      gap: 3px;
+    }
+    .language button {
+      border: 0;
+      border-radius: 999px;
+      background: transparent;
+      color: var(--muted);
+      padding: 8px 15px;
+      font: inherit;
+      font-size: .9rem;
+      font-weight: 650;
+      cursor: pointer;
+    }
+    .language button[aria-pressed="true"] {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    article {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: clamp(22px, 5vw, 44px);
+      box-shadow: 0 8px 28px rgba(24, 39, 75, .05);
+    }
+    article h2 {
+      margin: 30px 0 8px;
+      font-size: 1.2rem;
+      line-height: 1.35;
+    }
+    article h2:first-child { margin-top: 0; }
+    article p { margin: 8px 0 14px; }
+    article ul { padding-left: 1.35rem; margin: 8px 0 16px; }
+    article li { padding-left: 3px; margin: 4px 0; }
+    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    .contact-card {
+      margin: 18px 0 24px;
+      padding: 18px 20px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: #f8faff;
+    }
+    .contact-card strong { display: block; margin-bottom: 4px; }
+    .contact-email { font-size: 1.08rem; font-weight: 700; overflow-wrap: anywhere; }
+    .small { color: var(--muted); font-size: .92rem; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: .88rem;
+      padding: 22px 10px 0;
+    }
+    footer a { color: inherit; }
+    [hidden] { display: none !important; }
+    @media (max-width: 520px) {
+      header { padding-top: 36px; }
+      .toolbar { align-items: flex-start; }
+      article { border-radius: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="brand-mark">M+</span><span>MisGastos+ <span style="font-weight:500;opacity:.85">/ MyExpenses+</span></span></div>
+    <h1>Soporte</h1>
+    <p>Ayuda y asistencia · Help and support</p>
+  </header>
+
+  <main>
+    <div class="toolbar">
+      <div class="language" role="group" aria-label="Language">
+        <button type="button" id="es-button" aria-pressed="true">Español</button>
+        <button type="button" id="en-button" aria-pressed="false">English</button>
+      </div>
+    </div>
+
+    <article id="spanish" lang="es">
+      <h2>¿Necesitas ayuda con MisGastos+?</h2>
+      <p>Si tienes alguna pregunta, has encontrado un problema o necesitas ayuda con una funcionalidad de la aplicación, puedes ponerte en contacto con nosotros por correo electrónico.</p>
+
+      <div class="contact-card">
+        <strong>Correo electrónico de soporte</strong>
+        <a class="contact-email" href="mailto:support.misgastos@gmail.com">support.misgastos@gmail.com</a>
+        <p class="small">Pulsa la dirección para abrir tu aplicación de correo.</p>
+      </div>
+
+      <h2>Para que podamos ayudarte mejor</h2>
+      <p>Cuando escribas, intenta incluir:</p>
+      <ul>
+        <li>Una breve descripción de lo que estabas intentando hacer.</li>
+        <li>Los pasos que has seguido y lo que ha ocurrido.</li>
+        <li>El modelo de dispositivo y la versión de iOS, iPadOS o macOS que utilizas.</li>
+        <li>La versión de MisGastos+, si está disponible.</li>
+        <li>Una captura de pantalla, si ayuda a explicar el problema.</li>
+      </ul>
+      <p>Por tu seguridad, no incluyas contraseñas, datos bancarios ni información financiera que no sea necesaria. Si adjuntas una captura, oculta cualquier dato personal que no sea relevante para la consulta.</p>
+
+      <h2>Ayuda con Premium y las suscripciones</h2>
+      <p>Las compras, los pagos y la gestión de las suscripciones se realizan a través de Apple. Si tienes dudas sobre un cargo, la renovación o la cancelación, puedes consultar la información de suscripciones de tu cuenta de Apple.</p>
+      <p>Si ya has adquirido Premium y sus funciones no aparecen activadas, abre la pantalla Premium de MisGastos+ y utiliza la opción <strong>Restaurar compras</strong>. Si el problema continúa, escríbenos e indica el dispositivo que utilizas.</p>
+
+      <h2>Sincronización con iCloud</h2>
+      <p>MisGastos+ utiliza iCloud para sincronizar tus datos entre tus dispositivos Apple. Comprueba que has iniciado sesión con la misma cuenta de Apple en los dispositivos y que iCloud está disponible y activado. La sincronización también puede tardar un poco en completarse.</p>
+
+      <h2>Política de privacidad</h2>
+      <p>Puedes consultar cómo se gestionan los datos de la aplicación en nuestra <a href="../">política de privacidad</a>.</p>
+
+      <h2>Contacto</h2>
+      <p>Estamos disponibles para recibir consultas y avisos sobre problemas relacionados con MisGastos+.</p>
+      <p><a href="mailto:support.misgastos@gmail.com">Escribir a soporte</a></p>
+    </article>
+
+    <article id="english" lang="en" hidden>
+      <h2>Need help with MyExpenses+?</h2>
+      <p>If you have a question, have found an issue, or need help with an app feature, you can contact us by email.</p>
+
+      <div class="contact-card">
+        <strong>Support email</strong>
+        <a class="contact-email" href="mailto:support.misgastos@gmail.com">support.misgastos@gmail.com</a>
+        <p class="small">Select the address to open your email app.</p>
+      </div>
+
+      <h2>How to help us assist you</h2>
+      <p>When contacting support, please try to include:</p>
+      <ul>
+        <li>A brief description of what you were trying to do.</li>
+        <li>The steps you followed and what happened.</li>
+        <li>Your device model and iOS, iPadOS or macOS version.</li>
+        <li>Your MyExpenses+ app version, if available.</li>
+        <li>A screenshot, if it helps explain the issue.</li>
+      </ul>
+      <p>For your security, do not include passwords, bank details or unnecessary financial information. If you attach a screenshot, hide any personal details that are not relevant to your request.</p>
+
+      <h2>Premium and subscription help</h2>
+      <p>Purchases, payments and subscription management are handled through Apple. If you have questions about a charge, renewal or cancellation, you can review the subscription information in your Apple Account.</p>
+      <p>If you have already purchased Premium but its features do not appear to be active, open the Premium screen in MyExpenses+ and select <strong>Restore Purchases</strong>. If the issue continues, email us and tell us which device you are using.</p>
+
+      <h2>iCloud synchronization</h2>
+      <p>MyExpenses+ uses iCloud to synchronize your data across your Apple devices. Check that you are signed in with the same Apple Account on each device and that iCloud is available and enabled. Synchronization may also take a little time to complete.</p>
+
+      <h2>Privacy policy</h2>
+      <p>For information about how app data is handled, please read our <a href="../">privacy policy</a>.</p>
+
+      <h2>Contact</h2>
+      <p>We welcome questions and reports about issues related to MyExpenses+.</p>
+      <p><a href="mailto:support.misgastos@gmail.com">Email support</a></p>
+    </article>
+
+    <footer>
+      MisGastos+ / MyExpenses+ ·
+      <a href="../" id="privacy-link">Política de privacidad</a>
+    </footer>
+  </main>
+
+  <script>
+    const esButton = document.getElementById('es-button');
+    const enButton = document.getElementById('en-button');
+    const spanish = document.getElementById('spanish');
+    const english = document.getElementById('english');
+    const privacyLink = document.getElementById('privacy-link');
+
+    function setLanguage(language) {
+      const isSpanish = language === 'es';
+      spanish.hidden = !isSpanish;
+      english.hidden = isSpanish;
+      esButton.setAttribute('aria-pressed', String(isSpanish));
+      enButton.setAttribute('aria-pressed', String(!isSpanish));
+      document.documentElement.lang = language;
+      document.title = isSpanish ? 'Soporte · MisGastos+' : 'Support · MyExpenses+';
+      privacyLink.textContent = isSpanish ? 'Política de privacidad' : 'Privacy policy';
+    }
+
+    esButton.addEventListener('click', () => setLanguage('es'));
+    enButton.addEventListener('click', () => setLanguage('en'));
+    setLanguage('es');
+  </script>
+</body>
+</html>
